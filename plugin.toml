@@ -1,0 +1,18 @@
+id           = "kaze/firefox-bookmarks"
+name         = "Firefox Bookmarks"
+version      = "1.0.0"
+plugin_api   = 13
+author       = "kaze"
+license      = "MIT"
+icon         = "bookmark"
+description  = "Noctalia launcher provider for Firefox bookmarks. Type /b <search> or /b refresh."
+tags         = ["launcher", "bookmarks", "firefox"]
+dependencies = ["sqlite3"]
+
+[[launcher_provider]]
+id                       = "firefox-bookmarks"
+entry                    = "firefox-bookmarks.luau"
+prefix                   = "b"
+glyph                    = "bookmark"
+include_in_global_search = false
+debounce_ms              = 100
